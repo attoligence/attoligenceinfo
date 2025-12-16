@@ -1,0 +1,43 @@
+@media (max-width: 768px) {
+  .hero-container,
+  .interview-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .services-grid,
+  .jobs-grid,
+  .why-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+  }
+}
+@media (max-width: 768px) {
+  .service-detail,
+  .service-detail.reverse {
+    flex-direction: column;
+  }
+
+  .service-detail img {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .two-col {
+    flex-direction: column;
+  }
+
+  .timeline {
+    padding-left: 20px;
+  }
+}
